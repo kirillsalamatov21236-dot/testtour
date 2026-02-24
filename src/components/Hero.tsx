@@ -19,7 +19,7 @@ const Hero = () => {
                 </h1>
 
                 <p className="text-lg md:text-xl font-sans mb-12 text-gray-200 leading-relaxed max-w-3xl mx-auto">
-                    Бронируем только те резорты, которые инспектировали лично в 2023–2024 годах. Присылаем видео номеров, снятые на телефон без ретуши, чтобы ваши 150 000+ рублей не улетели на ветер.
+                    Бронируем только те резорты, которые инспектировали лично в 2024–2025 годах. Присылаем видео номеров, снятые на телефон без ретуши, чтобы ваши 150 000+ рублей не улетели на ветер.
                 </p>
 
                 <a href="#lead-form" className="inline-flex bg-primary hover:bg-primary-hover text-dark font-sans font-bold text-lg px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-[0_0_20px_rgba(255,204,0,0.4)] hover:shadow-[0_0_30px_rgba(255,204,0,0.6)] items-center justify-center gap-3 decoration-transparent">

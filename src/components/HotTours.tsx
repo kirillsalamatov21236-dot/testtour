@@ -40,7 +40,7 @@ const HotTours = () => {
             oldPrice: '60 000 ₽',
             newPrice: '42 000 ₽',
             discount: '-30%',
-            image: 'https://images.unsplash.com/photo-1541426062085-70321c8340d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+            image: 'https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
             rating: '4,8',
             pricePerPerson: 'от 21 000 ₽ / чел',
             description: 'Турция — страна контрастов, объединяющая богатую историю, теплое море и знаменитое гостеприимство «всё включено». Лучший выбор для насыщенного семейного отдыха.',
