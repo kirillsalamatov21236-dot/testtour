@@ -3,14 +3,22 @@ import React from 'react';
 const Hero = () => {
     return (
         <section className="relative w-full min-h-[90vh] flex items-center justify-center bg-gray-900 overflow-hidden">
-            {/* Background image overlay */}
-            <div
-                className="absolute inset-0 z-0 bg-cover bg-center opacity-50"
-                style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1540541338287-41700207dee6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80")' }}
-            ></div>
+            {/* Background Video */}
+            <video
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="absolute inset-0 z-0 w-full h-full object-cover opacity-70"
+                poster="https://images.unsplash.com/photo-1540541338287-41700207dee6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+            >
+                {/* Mixkit royalty-free tropical beach video */}
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-beautiful-beach-and-ocean-waves-4158-large.mp4" type="video/mp4" />
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-waves-coming-to-the-beach-5016-large.mp4" type="video/mp4" />
+            </video>
 
             {/* Gradient overlay for text readability */}
-            <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/70 via-black/40 to-black/70"></div>
+            <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/80 via-black/40 to-black/80"></div>
 
             <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-8 text-center text-white max-w-4xl pt-16">
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold leading-tight mb-8">

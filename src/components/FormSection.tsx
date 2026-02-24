@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 const FormSection = () => {
     const [step, setStep] = useState(1);
@@ -7,7 +7,20 @@ const FormSection = () => {
         dates: '',
         budget: '',
         whatsapp: '',
+        utm_source: '',
+        utm_medium: '',
+        utm_campaign: '',
     });
+
+    useEffect(() => {
+        const params = new URLSearchParams(window.location.search);
+        setFormData(prev => ({
+            ...prev,
+            utm_source: params.get('utm_source') || '',
+            utm_medium: params.get('utm_medium') || '',
+            utm_campaign: params.get('utm_campaign') || '',
+        }));
+    }, []);
 
     const [submitted, setSubmitted] = useState(false);
 
@@ -23,11 +36,13 @@ const FormSection = () => {
             return;
         }
 
+        console.log("Submitting form data with UTMs:", formData);
+
         setSubmitted(true);
         setTimeout(() => {
             setSubmitted(false);
             setStep(1);
-            setFormData({ destination: '', dates: '', budget: '', whatsapp: '' });
+            setFormData(prev => ({ ...prev, destination: '', dates: '', budget: '', whatsapp: '' }));
         }, 5000);
     };
 
