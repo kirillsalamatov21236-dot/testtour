@@ -1,52 +1,133 @@
 import React from 'react';
 
 const Trust = () => {
-    const features = [
-        {
-            title: '14 лет аудита курортов',
-            description: 'Лично проинспектировали отели в 17 странах с 2010 года, чтобы ваши 150 000+ рублей не улетели на ветер из-за грязного пляжа или плохой еды.',
-            icon: (
-                <svg fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-8 h-8 text-primary">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M11.42 15.17l4.58-4.58a.75.75 0 00-1.06-1.06l-4.05 4.05-1.55-1.55a.75.75 0 00-1.06 1.06l2.08 2.08z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M21 12A9 9 0 113 12a9 9 0 0118 0z" />
-                </svg>
-            )
-        },
-        {
-            title: 'Тройная защита ваших денег',
-            description: 'Работаем только с крупными туроператорами из реестра «Турпомощи», страхуем туры от невыезда и фиксируем итоговую цену без скрытых комиссий.',
-            icon: (
-                <svg fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-8 h-8 text-primary">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 2.25v1.5m0 16.5v1.5M4.93 4.93l1.06 1.06m12.02 12.02l1.06 1.06M2.25 12h1.5m16.5 0h1.5M4.93 19.07l1.06-1.06m12.02-12.02l1.06-1.06" />
-                </svg>
-            )
-        },
-        {
-            title: 'Решение проблем за 20 минут',
-            description: 'Остаемся на связи 24/7 во время вашей поездки: если трансфер задерживается или номер не соответствует брони, мы решаем это с принимающей стороной, пока вы пьете кофе.',
-            icon: (
-                <svg fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="w-8 h-8 text-primary">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-            )
-        }
-    ];
-
     return (
-        <section className="py-20 bg-light">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
-                    {features.map((feature, index) => (
-                        <div key={index} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 flex flex-col items-center text-center">
-                            <div className="bg-primary/10 p-4 rounded-full mb-6">
-                                {feature.icon}
+        <section className="py-24 bg-light overflow-hidden relative" id="trust">
+            {/* Decorative blobs */}
+            <div className="absolute top-0 right-0 -mr-20 w-72 h-72 bg-primary/5 rounded-full blur-3xl"></div>
+
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
+
+                {/* Support 24/7 */}
+                <div className="mb-24">
+                    <div className="text-center max-w-3xl mx-auto mb-16">
+                        <h2 className="text-3xl md:text-4xl font-serif font-bold text-dark mb-6 leading-tight">
+                            Страшно остаться один на один с равнодушным гидом и задержанным рейсом?
+                        </h2>
+                        <div className="w-20 h-1 bg-primary left-1/2 -ml-10 rounded-full mb-6 mx-auto relative"></div>
+                        <p className="text-lg text-gray-600 font-sans">
+                            С момента вашей посадки в самолет и до возвращения домой мы на связи <span className="font-bold text-dark">24/7</span>.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                        <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-start hover:shadow-md transition-shadow">
+                            <div className="bg-yellow-50 p-4 rounded-full mb-6">
+                                <svg className="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
                             </div>
-                            <h3 className="text-xl font-serif font-bold text-dark mb-4">{feature.title}</h3>
-                            <p className="text-gray-600 font-sans leading-relaxed">{feature.description}</p>
+                            <h3 className="text-xl font-serif font-bold text-dark mb-4">Трансфер задерживается более чем на 15 минут?</h3>
+                            <p className="text-gray-600 font-sans leading-relaxed">
+                                Вы пишете нам, мы связываемся с принимающей стороной напрямую. Вопрос решается моментально.
+                            </p>
                         </div>
-                    ))}
+
+                        <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-start hover:shadow-md transition-shadow">
+                            <div className="bg-yellow-50 p-4 rounded-full mb-6">
+                                <svg className="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                </svg>
+                            </div>
+                            <h3 className="text-xl font-serif font-bold text-dark mb-4">Дали номер с видом на стройку вместо моря?</h3>
+                            <p className="text-gray-600 font-sans leading-relaxed">
+                                Решаем вопрос с заменой на ресепшене за 20 минут через наших локальных партнеров.
+                            </p>
+                        </div>
+                    </div>
                 </div>
+
+                {/* Protection & Insurance */}
+                <div className="bg-white rounded-3xl p-8 lg:p-14 shadow-xl border border-gray-100 mb-24">
+                    <div className="max-w-3xl mb-12">
+                        <h2 className="text-3xl font-serif font-bold text-dark mb-6">
+                            А вдруг туроператор обанкротится и тур сорвется за день до вылета?
+                        </h2>
+                        <p className="text-lg text-gray-600 font-sans">
+                            Ваши деньги защищены юридически и финансово.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+                        <div>
+                            <h4 className="text-xl font-bold font-serif text-dark mb-3 flex items-center gap-3">
+                                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-dark text-white text-sm">1</span>
+                                Жесткий фильтр партнеров
+                            </h4>
+                            <p className="text-gray-600 font-sans text-sm leading-relaxed">
+                                Работаем только с 12 туроператорами, состоящими в реестре «Турпомощь» с уставным капиталом от 50 млн рублей.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 className="text-xl font-bold font-serif text-dark mb-3 flex items-center gap-3">
+                                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-dark text-white text-sm">2</span>
+                                Защита от форс-мажоров
+                            </h4>
+                            <p className="text-gray-600 font-sans text-sm leading-relaxed">
+                                Оформляем страховку от невыезда — возврат 100% суммы при внезапной болезни или отказе в визе.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 className="text-xl font-bold font-serif text-dark mb-3 flex items-center gap-3">
+                                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-dark text-white text-sm">3</span>
+                                Двойной контроль
+                            </h4>
+                            <p className="text-gray-600 font-sans text-sm leading-relaxed">
+                                Вычитываем билеты и ваучеры за 5 дней до вылета. Вы застрахованы от опечаток, из-за которых самостоятельных туристов не сажают на рейс.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Taxes & Hidden Fees Pre-travel */}
+                <div className="text-center max-w-4xl mx-auto">
+                    <h2 className="text-3xl md:text-4xl font-serif font-bold text-dark mb-6 leading-tight">
+                        Боитесь приехать в отель и узнать о налоге в 100$, когда нет наличных?
+                    </h2>
+                    <div className="w-20 h-1 bg-primary rounded-full mx-auto mb-8"></div>
+                    <p className="text-xl text-gray-600 font-sans mb-10">
+                        За 3 дня до вылета вы получаете <span className="font-bold text-dark">персонализированный памятку по стране:</span>
+                    </p>
+
+                    <div className="flex flex-col md:flex-row justify-center gap-6">
+                        <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 text-left flex-1">
+                            <svg className="w-6 h-6 text-primary mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                            <h4 className="font-bold text-dark mb-2">Налоги в отеле</h4>
+                            <p className="text-sm text-gray-600">Точная сумма туристического налога в отеле (если он есть).</p>
+                        </div>
+                        <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 text-left flex-1">
+                            <svg className="w-6 h-6 text-primary mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <h4 className="font-bold text-dark mb-2">Обмен валюты</h4>
+                            <p className="text-sm text-gray-600">Инструкция: где выгодно и безопасно поменять валюту.</p>
+                        </div>
+                        <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 text-left flex-1">
+                            <svg className="w-6 h-6 text-primary mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.906 14.142 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+                            </svg>
+                            <h4 className="font-bold text-dark mb-2">Связь и интернет</h4>
+                            <p className="text-sm text-gray-600">Способы подключения местной связи и интернета без блокировок.</p>
+                        </div>
+                    </div>
+
+                    <div className="mt-12 inline-block bg-primary/10 text-yellow-800 font-bold px-6 py-3 rounded-xl border border-primary/20">
+                        Никаких непредвиденных расходов на месте.
+                    </div>
+                </div>
+
             </div>
         </section>
     );
