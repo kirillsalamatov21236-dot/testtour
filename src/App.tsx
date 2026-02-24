@@ -6,7 +6,6 @@ import Masters from './components/Masters';
 import Reviews from './components/Reviews';
 import FormSection from './components/FormSection';
 import HotTours from './components/HotTours';
-import Quiz from './components/Quiz';
 import ContactsMap from './components/ContactsMap';
 import ManagerChat from './components/ManagerChat';
 
@@ -63,7 +62,6 @@ function App() {
         <Hero />
         <HotTours />
         <Services />
-        <Quiz />
         <Masters />
         <Trust />
         <Reviews />
